@@ -303,7 +303,15 @@ void main() {
       for (let i = 0; i < copies; i++) { const c = set.cloneNode(true); c.setAttribute('aria-hidden', 'true'); track.appendChild(c); }
     };
     fill(); new ResizeObserver(fill).observe(row);
-    if (reduce) return null;
+    if (reduce) {
+      return (vh, dt) => {
+        x -= Math.sign(base) * Math.abs(base) * 0.4 * dt;
+        if (width) x = ((x % width) - width) % width;
+        const r = row.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        track.style.transform = `translate3d(${x.toFixed(2)}px,0,0)`;
+      };
+    }
     return (vh, dt) => {
       const factor = (scroll.smooth / 1000) * 5;
       if (factor < 0) dir = -1; else if (factor > 0) dir = 1;
