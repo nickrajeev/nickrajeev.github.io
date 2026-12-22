@@ -164,6 +164,8 @@ button { font: inherit; color: inherit; }
 .kicker { margin-top: clamp(28px, 4vw, 44px); font-size: 14px; color: var(--text-2); letter-spacing: .01em; }
 .a-title { margin-top: 12px; max-width: 22ch; font-size: clamp(32px, 4.4vw, 56px); line-height: 1.08; font-weight: 700; letter-spacing: -.025em; text-wrap: balance; }
 .a-title em { font-style: italic; font-weight: 600; }
+.a-intro { margin-top: 20px; max-width: 62ch; font-size: clamp(17px, 1.3vw, 20px); line-height: 1.6; color: var(--text-3); text-wrap: pretty; }
+.a-intro a { color: var(--text); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .prose { max-width: 700px; padding-bottom: 8px; font-size: clamp(17px, 1.2vw, 19px); line-height: 1.75; color: var(--text-3); }
 .prose-wide { max-width: 760px; }
 .prose > * + *, .prose .blog > * + *, .prose .idea > * + * { margin-top: 1.05em; }
@@ -171,6 +173,7 @@ button { font: inherit; color: inherit; }
 .prose h3 { margin-top: 2em; font-size: 1.12em; line-height: 1.35; font-weight: 650; color: var(--text); text-wrap: balance; }
 .prose h4 { margin-top: 1.6em; font-size: 1em; font-weight: 650; color: var(--text); }
 .prose h2 + *, .prose h3 + *, .prose h4 + * { margin-top: .6em; }
+.prose > :first-child { margin-top: 0; }
 .prose b, .prose strong, .prose .lbl { color: var(--text); font-weight: 600; }
 .prose a { color: var(--text); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .prose ol { padding-left: 1.5em; list-style: decimal; }
