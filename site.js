@@ -58,3 +58,15 @@
     });
   }
 }
+
+/* Client logo scroller: pause and resume */
+(() => {
+  const btn = document.querySelector('[data-marquee-toggle]');
+  if (!btn) return;
+  const box = btn.closest('.clients');
+  btn.addEventListener('click', () => {
+    const paused = box.classList.toggle('paused');
+    btn.setAttribute('aria-pressed', String(paused));
+    btn.textContent = paused ? 'Play' : 'Pause';
+  });
+})();
