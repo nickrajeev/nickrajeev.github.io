@@ -138,7 +138,7 @@ void main() {
     [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T].forEach(k => gl.texParameteri(gl.TEXTURE_2D, k, gl.CLAMP_TO_EDGE));
     const view = { w: 1, h: 1, ratio: 1 }, fsize = { w: 0, h: 0 };
     const trail = [], pointer = { x: .5, y: .5, sx: .5, sy: .5, inside: false, fresh: true };
-    let time = 0, intro = reduce ? 1 : 0, frameSeed = 0, grainClock = 0, raf = 0, last = 0, visible = true;
+    let time = 0, intro = 0, frameSeed = 0, grainClock = 0, raf = 0, last = 0, visible = true;
 
     const draw = () => {
       const aspect = view.w / view.h, rad = o.angle * Math.PI / 180;
@@ -192,11 +192,11 @@ void main() {
     const frame = now => {
       raf = 0; if (!visible || document.hidden) return;
       const dt = last ? clamp((now - last) / 1000, 0.001, 0.05) : 1 / 60; last = now;
-      if (!reduce) time += dt * o.speed * 0.16;
+      time += dt * o.speed * (reduce ? 0.07 : 0.16);
       if (intro < 1) intro = Math.min(1, intro + dt / 1.6);
       grainClock += dt; if (!reduce && grainClock > 1 / 24) { grainClock = 0; frameSeed = (frameSeed + 1) % 97; }
       touches(dt, view.w / view.h); draw();
-      if (!reduce || intro < 1 || trail.length) raf = requestAnimationFrame(frame); else last = 0;
+      raf = requestAnimationFrame(frame);
     };
     function wake() { if (!raf && visible && !document.hidden) raf = requestAnimationFrame(frame); }
     const locate = e => {
@@ -223,7 +223,6 @@ void main() {
     const words = text.split(' ').map(w => `<span class="w">${Array.from(w).map(c => `<span class="c" style="--i:${i++}">${c}</span>`).join('')}</span>`);
     el.innerHTML = `<span class="sr-only">${text}</span><span aria-hidden="true">${words.join(' ')}</span>`;
     const go = () => el.classList.add('go');
-    if (reduce) return go();
     Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 1200))]).then(() => requestAnimationFrame(go));
   }
 
@@ -235,8 +234,7 @@ void main() {
     const text = el.textContent.trim();
     el.innerHTML = `<span class="sr-only">${text}</span><span aria-hidden="true">${text.split(/(\s+)/).map(w => (w.trim() ? `<span class="wd">${w}</span>` : w)).join('')}</span>`;
     const pieces = $$('.wd', el);
-    if (reduce) return null;
-    const span = 0.5, gap = 0.05, base = 0.12, blur = 4, rot = 3;
+    const span = 0.5, gap = 0.05, base = reduce ? 0.3 : 0.12, blur = reduce ? 0 : 4, rot = reduce ? 0 : 3;
     const total = span + (pieces.length - 1) * gap;
     const last = pieces.map(() => -1);
     return vh => {
@@ -251,7 +249,7 @@ void main() {
         const t = clamp((at - i * gap) / span, 0, 1);
         if (t === last[i]) return; last[i] = t;
         w.style.opacity = t >= 1 ? '' : (base + (1 - base) * t).toFixed(3);
-        w.style.filter = t < 1 ? `blur(${(blur * (1 - t)).toFixed(2)}px)` : '';
+        w.style.filter = t < 1 && blur ? `blur(${(blur * (1 - t)).toFixed(2)}px)` : '';
       });
     };
   }
@@ -398,7 +396,10 @@ void main() {
         little when you scroll fast (shares the velocity from section 5).
      ------------------------------------------------------------------ */
   function sign(el) {
-    if (reduce) return null;
+    if (reduce) {
+      new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting) { el.classList.add('up'); io.disconnect(); } }), { threshold: 0.35 }).observe(el);
+      return null;
+    }
     const s = { up: 0.2, vup: 0, a: 0, va: 0 };
     let planted = false, delay = 0;
     new IntersectionObserver((es, io) => es.forEach(e => {
@@ -453,7 +454,7 @@ void main() {
      Wire-up: one animation loop drives every scroll-linked effect.
      ------------------------------------------------------------------ */
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
-  $$('.reveal').forEach(el => (reduce ? el.classList.add('in') : io.observe(el)));
+  $$('.reveal').forEach(el => io.observe(el));
 
   $$('[data-grainient]').forEach(el => grainient(el));
   $$('[data-split]').forEach(splitText);
