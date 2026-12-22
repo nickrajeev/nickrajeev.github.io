@@ -1,159 +1,68 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nived Rajeev - Portfolio</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M471.6 21.7c-21.9-21.9-57.3-21.9-79.2 0L362.3 51.7l97.9 97.9 30.1-30.1c21.9-21.9 21.9-57.3 0-79.2L471.6 21.7zm-299.2 220c-6.1 6.1-10.8 13.6-13.5 21.9l-29.6 88.8c-2.9 8.6-.6 18.1 5.8 24.6s15.9 8.7 24.6 5.8l88.8-29.6c8.2-2.7 15.7-7.4 21.9-13.5L437.7 172.3 339.7 74.3 172.4 241.7zM96 64C43 64 0 107 0 160V416c0 53 43 96 96 96H352c53 0 96-43 96-96V320c0-17.7-14.3-32-32-32s-32 14.3-32 32v96c0 17.7-14.3 32-32 32H96c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H96z'/></svg>">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@900&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nived Rajeev: account manager, content strategist and copywriter</title>
+  <meta name="claude:search" content="A dark, minimal personal portfolio site for an account manager and copywriter. The home page shows his name and roles, an index of agency work, writing and personal projects, a short about with client names, and contact details. Other pages list campaigns, writing samples with filters, and personal projects.">
+  <meta name="description" content="Brand strategy, campaigns and copy for real estate developers and B2B brands.">
+  <meta name="theme-color" content="#141517">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141517'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='28' text-anchor='middle' fill='%23f2f2ee'%3ENR%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-    <header class="navbar">
-        <div class="container">
-            <a href="/" class="logo">NIVED RAJEEV</a>
-            <nav>
-                <ul>
-                    <li><a href="/" class="active">Home</a></li>
-                    <li><a href="about">About</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <section class="hero">
-        <div class="container hero-content">
-            <img src="assets/c0cc306d-b175-4690-a4bb-40c1d5e404d3.jpg" alt="Nived Rajeev Profile Picture" class="profile-pic">
-            <h1>NIVED RAJEEV</h1>
-            <p class="bio">Content Strategist, Editor, and Copywriter.</p>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="head">
+    <div class="wrap">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="agency-work.html">Agency Work</a></li><li><a href="writing.html">Writing</a></li><li><a href="personal-projects.html">Personal Projects</a></li><li><a href="assets/Nived-Rajeev-Resume.pdf" target="_blank" rel="noopener">Resume</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap intro">
+      <h1 class="big">Nived Rajeev</h1>
+      <p class="roles">Account Manager&nbsp;/ Content Strategist&nbsp;/ Copywriter&nbsp;/ Content Writer</p>
+      <p class="lede">Brand strategy, campaigns and copy for real estate developers and B2B brands.</p>
+      <p class="small">Kannur, Kerala</p>
     </section>
 
-    <main class="container">
-        <section id="portfolio-grid" class="articles-section">
-            <div class="grid-container">
-                <!-- Article 1 -->
-             <a href="https://drive.google.com/file/d/1gtjbniWX_iPCN3q5HG_NZFLuxULtH03e/view?usp=sharing" target="_blank" class="card">
-                    <img src="https://i.ibb.co/jvT98Vwd/161773022-109678444535191-9119955788964832184-n.jpg" alt="Paper Boat Swing: Marketing Campaign">
-                    <div class="card-content">
-                        <h3>Paper Boat Swing: #TasteOfNow Marketing Campaign</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Jan 10, 2024</p>
-                        <p class="excerpt">Sample marketing campaign created for an expressive product.</p>
-                    </div>
-                </a> 
-                <!-- Article 2 -->
-                <a href="assets/eaa29bf0-3d4c-42db-9900-30a5e65db3dc.pdf" target="_blank" class="card">
-                    <img src="assets/f64ee809-a01a-4220-bd52-8a5f5ce4d884.webp" alt="Video Emotion Analysis in Ad Testing">
-                    <div class="card-content">
-                        <h3>Video Emotion Analysis in Ad Testing: Blog Creation Process</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Sep 24, 2025</p>
-                        <p class="excerpt">This article shows my process of creating an SEO-friendly blog.</p>
-                    </div>
-                </a>
-                <!-- Article 3 -->
-                <a href="https://uniathena.com/how-to-use-chatgpt-for-business-2024" target="_blank" class="card">
-                    <img src="assets/872fffcb-a83d-4180-8e77-611aee305011.jpg" alt="How To Use ChatGPT For Business">
-                    <div class="card-content">
-                        <h3>How To Use ChatGPT For Business In 2025</h3>
-                        <p class="publication">UniAthena</p>
-                        <p class="date">Mar 12, 2024</p>
-                        <p class="excerpt">In this blog, we will explore practical insights on how to use ChatGPT for business effectively...</p>
-                    </div>
-                </a>
-                <!-- Article 4 -->
-                <a href="assets/e926417f-be4a-4947-b672-990c92a7d839.pdf" target="_blank" class="card">
-                    <img src="assets/418bf86f-29c4-40ec-8f13-2f0f05357135.webp" alt="Biography of Avicenna">
-                    <div class="card-content">
-                        <h3>Biography of Avicenna (Ibn Sina)</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Sep 20, 2025</p>
-                        <p class="excerpt">Avicenna, better known as Ibn Sina, was born in 980 CE, in a small village called Afshana...</p>
-                    </div>
-                </a>
-                <!-- Article 5 -->
-                <a href="assets/9450d1ac-1a47-4f45-8349-1b363b316db3.pdf" target="_blank" class="card">
-                    <img src="assets/d24e6ac2-2fa1-4bd8-b798-82007c3d0887.jpg" alt="The Broken Promise: Cohen v. Cowles Media Co.">
-                    <div class="card-content">
-                        <h3>The Broken Promise: Cohen v. Cowles Media Co.</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Sep 15, 2025</p>
-                        <p class="excerpt">Cohen v. Cowles Media Co. was a landmark U.S. Supreme Court case decided in 1991...</p>
-                    </div>
-                </a>
-                <!-- Article 6 -->
-                 <a href="assets/be3974e7-ca6e-446d-b06c-329cec38f48a.pdf" target="_blank" class="card">
-                    <img src="assets/b685e24f-c19a-4647-baa4-9af01e335583.webp" alt="The Cosmic Cycle in Hinduism">
-                    <div class="card-content">
-                        <h3>The Cosmic Cycle in Hinduism</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Aug 29, 2025</p>
-                        <p class="excerpt">Hinduism is an Indian religion that is thousands of years old. The Hindu belief system is based on four fundamental principles...</p>
-                    </div>
-                </a>
-                <!-- Article 7 -->
-                <a href="assets/c5a01bad-39c0-484c-bb58-9bfd93643ab7.pdf" target="_blank" class="card">
-                    <img src="assets/45848ab0-485f-4e61-9982-9e70e32461bc.webp" alt="The Shepherd and the King">
-                    <div class="card-content">
-                        <h3>The Shepherd and the King: Research Paper</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Aug 20, 2025</p>
-                        <p class="excerpt">Throughout the Hebrew Bible and the New Testament, the character of God is also compared to that of a shepherd...</p>
-                    </div>
-                </a>
-                <!-- Article 8 -->
-                <a href="https://uniathena.com/career-in-supply-chain-management" target="_blank" class="card">
-                    <img src="assets/56486ed0-ab79-4f73-806a-2774e17622b2.jpg" alt="Career in Supply Chain Management">
-                    <div class="card-content">
-                        <h3>Career in Supply Chain Management: A Path to Promising Opportunities</h3>
-                        <p class="publication">UniAthena</p>
-                        <p class="date">Sep 01, 2023</p>
-                        <p class="excerpt">Are you someone who enjoys problem-solving, optimizing processes, and ensuring efficient operations?...</p>
-                    </div>
-                </a>
-                <!-- Article 9 -->
-                <a href="https://sites.google.com/view/crafting-digital-marketing?usp=sharing" target="_blank" class="card">
-                    <img src="assets/36bb0de0-5b76-4a48-9e93-d97c4728f608.jpg" alt="Crafting a Digital Marketing Career">
-                    <div class="card-content">
-                        <h3>Crafting a Digital Marketing Career: From Entry-Level to Expert</h3>
-                        <p class="publication">UniAthena</p>
-                        <p class="date">Jan 03, 2024</p>
-                        <p class="excerpt">Before soaring to expert status, building a strong foundation is essential...</p>
-                    </div>
-                </a>
-                <!-- Article 19: NEWLY ADDED -->
-                <a href="assets/2ba94020-c46d-49a1-93ac-740243560a45.pdf" target="_blank" class="card">
-                    <img src="assets/a317b535-6160-4b07-8a33-5a5f2a82dbaf.jpg" alt="No Más Bebés Movie Review">
-                    <div class="card-content">
-                        <h3>Movie Review - No Más Bebés</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Sep 05, 2025</p>
-                        <p class="excerpt">This American documentary film tells the story of immigrant women who were sterilized upon going into labor.</p>
-                    </div>
-                </a>
-                <!-- Article 11: NEWLY ADDED -->
-                <a href="https://uniathena1.blogspot.com/2024/01/navigating-health-and-safety-management.html" target="_blank" class="card">
-                    <img src="assets/2f09408b-55fe-4f09-ac8d-e278cb630c9b.jpg" alt="Navigating Health and Safety Management">
-                    <div class="card-content">
-                        <h3>Navigating Health and Safety Management: A Blueprint for Workplace Well-Being</h3>
-                        <p class="publication">Personal</p>
-                        <p class="date">Jan 10, 2024</p>
-                        <p class="excerpt">Employee well-being is a priority for organizations, and at its heart lies the critical role of health and safety management.</p>
-                    </div>
-                </a>
-            </div>
-        </section>
-    </main>
+    <section class="index" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title">Work</h2>
+        <ul>
+          <li><a href="agency-work.html"><span><span class="name">Agency Work</span><span class="desc">Campaigns for real estate and B2B brands</span></span><span class="count">1 project</span></a></li>
+          <li><a href="writing.html"><span><span class="name">Writing</span><span class="desc">SEO blogs, research and reviews</span></span><span class="count">10 pieces</span></a></li>
+          <li><a href="personal-projects.html"><span><span class="name">Personal Projects</span><span class="desc">Ideas worked up on my own</span></span><span class="count">1 project</span></a></li>
+        </ul>
+      </div>
+    </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Nived Rajeev</p>
+    <section class="wrap about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="body">
+        <p>Seven years in content and marketing, from SEO writing and campaigns to running client accounts. Most recently, as Account Manager at Watercrab, I took real estate and B2B campaigns from strategy and concept through to copy and delivery.</p>
+        <div class="clients">
+          <h3>Clients worked with</h3>
+          <ul><li>Prestige Group</li><li>Eli Lilly</li><li>Astrum</li><li>ALOK Masterbatches</li></ul>
         </div>
-    </footer>
+        <a class="textlink" href="assets/Nived-Rajeev-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </section>
+  </main>
 
+  <footer id="contact" class="foot">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <a class="mail" href="mailto:nived.rajeev29@gmail.com">nived.rajeev29@gmail.com</a>
+      <ul class="links">
+        <li><a href="tel:+917356500481">+91 73565 00481</a></li>
+        <li><a href="https://www.linkedin.com/in/nivedrajeev97/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="assets/Nived-Rajeev-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+      </ul>
+      <p class="fine">© 2026 Nived Rajeev. Campaign creatives belong to their clients and are shown with credit to Watercrab.</p>
+    </div>
+  </footer>
+  <script src="site.js" defer></script>
 </body>
 </html>
