@@ -81,16 +81,15 @@ button { font: inherit; color: inherit; }
 .about .body { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
 .about p { font-size: clamp(17px, 1.35vw, 19px); color: var(--text-2); max-width: 38em; }
 .clients { align-self: stretch; width: 100%; }
-.clients-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
-.clients h3 { font-size: 14px; font-weight: 600; color: var(--text-3); }
-.marquee-toggle { padding: 6px 0; border: 0; background: none; font-size: 13px; color: var(--text-2); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-.marquee-toggle:hover { color: var(--text); }
+.clients h3 { margin-bottom: 14px; font-size: 14px; font-weight: 600; color: var(--text-3); }
 .marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 .marquee-track { display: flex; width: max-content; animation: marquee 48s linear infinite; }
 .marquee .logos { display: flex; flex-wrap: nowrap; align-items: center; gap: 0 clamp(40px, 4.5vw, 64px); padding: 6px clamp(40px, 4.5vw, 64px) 6px 0; }
 .marquee .logos li { flex: none; }
 .marquee .logos img { opacity: 1; }
-.marquee:hover .marquee-track, .clients.paused .marquee-track { animation-play-state: paused !important; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused !important; }
+.marquee .logos a { display: block; border-radius: 4px; }
+.marquee .logos a:focus-visible { outline-offset: 6px; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .textlink { font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
 .textlink:hover { text-decoration-thickness: 2px; }
