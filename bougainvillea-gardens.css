@@ -100,15 +100,11 @@ dd { margin-top: 8px; font-size: 18px; line-height: 1.45; color: var(--ink); }
 @media (max-width: 860px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 460px) { .facts { grid-template-columns: 1fr; } }
 
-/* ---------- Insight + device ---------- */
+/* ---------- Insight ---------- */
 .idea { padding-block: clamp(80px, 12vw, 150px) clamp(80px, 11vw, 140px); }
 .insight { margin-top: 26px; max-width: 22em; font-size: clamp(30px, 4.2vw, 54px); line-height: 1.22; color: var(--ink); }
 .insight .wd { display: inline-block; }
 .insight-turn { margin-top: clamp(28px, 4vw, 44px); max-width: 24em; font-size: clamp(24px, 2.8vw, 36px); line-height: 1.3; color: var(--rose); }
-.device { margin-top: clamp(70px, 10vw, 130px); padding-top: 34px; border-top: 1px solid var(--rose-dim); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 18px 60px; align-items: start; }
-.device-line { font-weight: 400; font-size: clamp(26px, 3vw, 38px); line-height: 1.22; color: var(--ink); text-wrap: balance; }
-.device-body { margin-top: 18px; max-width: 34em; font-size: clamp(18px, 1.6vw, 20px); line-height: 1.6; color: var(--text); }
-@media (max-width: 760px) { .device { grid-template-columns: 1fr; } }
 
 /* ---------- Phases ---------- */
 .phase { padding-block: clamp(80px, 11vw, 140px); }
