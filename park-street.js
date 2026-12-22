@@ -305,7 +305,7 @@ void main() {
     fill(); new ResizeObserver(fill).observe(row);
     if (reduce) {
       return (vh, dt) => {
-        x -= Math.sign(base) * Math.abs(base) * 0.4 * dt;
+        x -= Math.sign(base) * Math.abs(base) * 0.65 * dt;
         if (width) x = ((x % width) - width) % width;
         const r = row.getBoundingClientRect();
         if (r.bottom < 0 || r.top > vh) return;
