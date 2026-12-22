@@ -89,7 +89,7 @@ button { font: inherit; color: inherit; }
 .marquee-track { display: flex; width: max-content; animation: marquee 48s linear infinite; }
 .marquee .logos { display: flex; flex-wrap: nowrap; align-items: center; gap: 0 clamp(40px, 4.5vw, 64px); padding: 6px clamp(40px, 4.5vw, 64px) 6px 0; }
 .marquee .logos li { flex: none; }
-.marquee .logos img { opacity: .85; }
+.marquee .logos img { opacity: 1; }
 .marquee:hover .marquee-track, .clients.paused .marquee-track { animation-play-state: paused !important; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .textlink { font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
