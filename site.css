@@ -89,6 +89,7 @@ button { font: inherit; color: inherit; }
 .marquee .logos img { opacity: 1; }
 .marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused !important; }
 .marquee .logos a { display: block; border-radius: 4px; }
+.marquee .logos img { max-width: none; }
 .marquee .logos a:focus-visible { outline-offset: 6px; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .textlink { font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
