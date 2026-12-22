@@ -168,10 +168,10 @@ button { font: inherit; color: inherit; }
 .a-intro a { color: var(--text); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .prose { max-width: 700px; padding-bottom: 8px; font-size: clamp(17px, 1.2vw, 19px); line-height: 1.75; color: var(--text-3); }
 .prose-wide { max-width: 760px; }
-.prose > * + *, .prose .blog > * + *, .prose .idea > * + * { margin-top: 1.05em; }
+.prose > * + *, .prose :where(.blog, .idea) > * + * { margin-top: 1.05em; }   /* one class: beats the reset, loses to the heading rules below */
 .prose h2 { margin-top: 2.4em; font-size: clamp(22px, 2vw, 28px); line-height: 1.25; font-weight: 650; letter-spacing: -.01em; color: var(--text); text-wrap: balance; }
 .prose h3 { margin-top: 2em; font-size: 1.12em; line-height: 1.35; font-weight: 650; color: var(--text); text-wrap: balance; }
-.prose h4 { margin-top: 1.6em; font-size: 1em; font-weight: 650; color: var(--text); }
+.prose h4 { margin-top: 1.6em; margin-bottom: 0; font-size: 1em; font-weight: 650; color: var(--text); }
 .prose h2 + *, .prose h3 + *, .prose h4 + * { margin-top: .6em; }
 .prose > :first-child { margin-top: 0; }
 .prose b, .prose strong, .prose .lbl { color: var(--text); font-weight: 600; }
@@ -183,6 +183,7 @@ button { font: inherit; color: inherit; }
 .prose li + li { margin-top: .4em; }
 .prose li::marker { color: var(--text-2); }
 .prose figure { margin-block: 2em; }
+.prose :is(h2, h3, h4) + figure { margin-top: .8em; }
 .prose figure img { border-radius: 6px; background: var(--alt); }
 .prose .small-fig img { max-width: min(100%, 420px); }
 .prose figcaption { margin-top: 10px; font-size: 13px; color: var(--text-2); }
