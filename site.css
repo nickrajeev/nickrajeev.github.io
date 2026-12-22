@@ -222,3 +222,46 @@ button { font: inherit; color: inherit; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .marquee-track { animation-name: marquee !important; animation-duration: 60s !important; animation-timing-function: linear !important; animation-iteration-count: infinite !important; }
 }
+
+/* Resume: the page and the PDF are linked side by side */
+.nav-cv a + a { color: var(--text-2); }
+.cv-links { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+
+/* Resume page */
+.cv-head { gap: 14px; }
+.cv-roles { font-size: clamp(18px, 1.7vw, 24px); line-height: 1.35; font-weight: 500; color: var(--text-3); }
+.cv-contact { display: flex; flex-wrap: wrap; gap: 6px 0; font-size: 15px; color: var(--text-2); }
+.cv-contact li + li::before { content: "·"; margin-inline: 10px; color: var(--line); }
+.cv-contact a { color: var(--text-3); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; text-decoration-color: var(--line); }
+.cv-contact a:hover { color: var(--text); text-decoration-color: var(--text-2); }
+.cv-pdf { margin-top: 10px; display: inline-flex; align-items: center; padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; font-size: 15px; font-weight: 600; text-decoration: none; transition: background .25s, border-color .25s; }
+.cv-pdf:hover { background: var(--alt); border-color: var(--text-2); }
+.cv { padding-bottom: clamp(56px, 7vw, 96px); }
+.cv-sec { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 14px 48px; padding-block: clamp(28px, 3.4vw, 44px); border-top: 1px solid var(--line-soft); }
+.cv-sec h2 { font-size: 14px; font-weight: 600; color: var(--text-2); letter-spacing: .01em; padding-top: 3px; }
+.cv-sec > div { max-width: 780px; }
+.cv-lead { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.7; color: var(--text-3); }
+.job + .job { margin-top: clamp(28px, 3vw, 38px); }
+.job h3 { font-size: clamp(18px, 1.45vw, 21px); line-height: 1.35; font-weight: 650; color: var(--text); }
+.job .meta { margin-top: 4px; font-size: 15px; color: var(--text-2); }
+.job .clients { margin-top: 12px; font-size: 16px; color: var(--text-3); }
+.job .clients span { color: var(--text); font-weight: 600; }
+.job ul { margin-top: 12px; padding-left: 1.15em; list-style: disc; font-size: 16px; line-height: 1.65; color: var(--text-3); }
+.job li + li { margin-top: .4em; }
+.job li::marker { color: var(--text-2); }
+.certs li { font-size: 16px; line-height: 1.5; color: var(--text); }
+.certs li + li { margin-top: 10px; }
+.certs a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; text-decoration-color: var(--line); }
+.certs a:hover { text-decoration-color: var(--text-2); }
+.certs span { color: var(--text-2); }
+.skills > div { display: grid; grid-template-columns: minmax(0, 250px) minmax(0, 1fr); gap: 4px 28px; padding-block: 14px; border-bottom: 1px solid var(--line-soft); }
+.skills > div:first-child { padding-top: 2px; }
+.skills > div:last-child { border-bottom: 0; }
+.skills dt { font-size: 15px; font-weight: 600; color: var(--text); }
+.skills dd { font-size: 16px; line-height: 1.55; color: var(--text-3); }
+.nw { white-space: nowrap; }
+@media (max-width: 760px) {
+  .cv-sec, .skills > div { grid-template-columns: 1fr; }
+  .cv-contact { flex-direction: column; gap: 4px; }
+  .cv-contact li + li::before { content: none; }
+}
