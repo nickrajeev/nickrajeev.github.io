@@ -197,7 +197,7 @@ button { font: inherit; color: inherit; }
 .prose .blog-title { margin-top: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.2; letter-spacing: -.01em; }
 .prose .wordcount { margin-top: 2em; }
 .prose .refs { margin-top: .8em; font-size: 15px; line-height: 1.6; color: var(--text-2); }
-.prose .refs p { padding-left: 1.25em; text-indent: -1.25em; overflow-wrap: anywhere; }
+.prose .refs p { overflow-wrap: anywhere; }
 .prose .nw { white-space: nowrap; }
 .prose .refs p + p { margin-top: .7em; }
 .table-wrap { overflow-x: auto; margin-block: 1.2em 1.6em; border: 1px solid var(--line); border-radius: 8px; }
