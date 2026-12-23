@@ -89,6 +89,7 @@
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll);
   onScroll();
+  $$('details.fold').forEach(d => d.addEventListener('toggle', onScroll));
 
   /* Research tabs (arrow keys move between them) */
   const tabs = $$('[role="tab"]');

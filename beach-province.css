@@ -174,7 +174,7 @@ details:last-child { border-bottom: 1px solid var(--rule); }
 summary { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr) 24px; gap: 8px 28px; align-items: baseline; padding: 18px 0; cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: "+"; font-size: 22px; line-height: 1; color: var(--brown); justify-self: end; transition: transform .3s ease; }
-details[open] summary::after { transform: rotate(45deg); }
+details[open] > summary::after { transform: rotate(45deg); }
 .th { font-weight: 700; font-size: 15px; color: var(--brown); }
 .tk { font-weight: 600; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.4; }
 details > p { padding: 0 0 20px; margin-left: calc(260px + 28px); max-width: 40em; font-size: 16px; line-height: 1.65; color: var(--brown); }
@@ -358,3 +358,42 @@ details[open] > p { animation: fade-in .4s ease; }
 .facts div { display: block; margin: 0; }
 .facts div + div::before { content: none; }
 @media (max-width: 640px) { .facts { grid-template-columns: 1fr; gap: 6px; } }
+
+/* In short: brief, insight, idea */
+.gist { padding-block: clamp(56px, 7vw, 90px); }
+.gist-list { display: grid; gap: 0; border-top: 1px solid var(--rule); }
+.gist-list > div { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 8px 32px; align-items: baseline; padding-block: 22px; border-bottom: 1px solid var(--rule); }
+.gist-list dt { font-weight: 600; font-size: 15px; color: var(--muted); }
+.gist-list dd { margin: 0; font-weight: 600; font-size: clamp(20px, 2vw, 26px); line-height: 1.35; color: var(--ink); max-width: 34em; text-wrap: balance; }
+.gist-list dd b { font-weight: 800; color: var(--rust); }
+@media (max-width: 640px) { .gist-list > div { grid-template-columns: 1fr; gap: 4px; } }
+
+/* How I got there */
+.how { background: var(--card); padding-block: clamp(76px, 10vw, 120px); }
+.how h2 { font-size: clamp(34px, 4vw, 52px); line-height: 1.1; }
+.how-steps { margin-top: 30px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.how-steps li { padding: 24px 0 0; border-top: 2px solid var(--ink); }
+.how-k { display: block; font-size: 14px; font-weight: 600; color: var(--muted); }
+.how-line { margin-top: 6px; font-weight: 800; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.15; color: var(--rust); }
+.how-steps li p + p { margin-top: 10px; font-size: 16px; line-height: 1.55; color: var(--brown); max-width: 32em; }
+.how-sub { margin-top: clamp(48px, 6vw, 72px); font-weight: 800; font-size: clamp(24px, 2.4vw, 30px); line-height: 1.2; color: var(--ink); }
+@media (max-width: 760px) { .how-steps { grid-template-columns: 1fr; gap: 28px; } }
+
+/* Folds: lines explored, full strategy */
+.fold-sec { padding-block: 0 clamp(56px, 7vw, 90px); }
+details.fold { border: 0; }
+details.fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); cursor: pointer; list-style: none; font-weight: 800; font-size: clamp(19px, 1.8vw, 23px); color: var(--ink); grid-template-columns: none; }
+details.fold > summary::after { font-size: 28px; }
+details.fold > summary:hover span { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.fold-body { padding-top: 30px; display: grid; gap: 34px; }
+.fold-body .options, .fold-body .changed { margin: 0; }
+.strategy-fold { background: var(--sand); }
+details.strategy-fold > summary { display: block; padding: clamp(40px, 5vw, 64px) 0; border: 0; }
+details.strategy-fold > summary::after { content: none; }
+.strategy-fold .fold-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.strategy-fold .fold-row::after { content: "+"; font-size: 28px; line-height: 1; font-weight: 600; color: var(--brown); transition: transform .3s ease; }
+.strategy-fold[open] .fold-row::after { transform: rotate(45deg); }
+details.strategy-fold > summary:hover .fold-row span { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.fold-body .changed { border-color: var(--rule); background: var(--card); }
+.fold-body .changed .label { color: var(--rust); }
+.fold-body .changed p { color: var(--brown); }
