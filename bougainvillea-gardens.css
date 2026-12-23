@@ -186,3 +186,9 @@ dd { margin-top: 8px; font-size: 18px; line-height: 1.45; color: var(--ink); }
   .facts div + div::before { content: none; }
 }
 @media (max-width: 620px) { .topline ul li.nav-home { display: list-item; } }
+
+/* Project details: two balanced columns (Client | Agency, Scope | My role). */
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 56px; align-items: baseline; }
+.facts div { display: block; margin: 0; }
+.facts div + div::before { content: none; }
+@media (max-width: 640px) { .facts { grid-template-columns: 1fr; gap: 6px; } }
