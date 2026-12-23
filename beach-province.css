@@ -312,3 +312,4 @@ details[open] > p { animation: fade-in .4s ease; }
   .facts div + div { margin-top: 4px; }
   .facts div + div::before { content: none; }
 }
+@media (max-width: 620px) { .topline ul li.nav-home { display: list-item; } }

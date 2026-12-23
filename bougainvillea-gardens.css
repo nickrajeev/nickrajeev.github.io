@@ -185,3 +185,4 @@ dd { margin-top: 8px; font-size: 18px; line-height: 1.45; color: var(--ink); }
   .facts div + div { margin-top: 4px; }
   .facts div + div::before { content: none; }
 }
+@media (max-width: 620px) { .topline ul li.nav-home { display: list-item; } }
