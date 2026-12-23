@@ -58,3 +58,32 @@
     });
   }
 }
+
+/* Back to the top: a plain arrow on the site's own pages */
+{
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'to-top';
+  b.setAttribute('aria-label', 'Back to the top'); b.title = 'Back to the top';
+  b.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5.5M5.75 11.25 12 5l6.25 6.25" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.body.append(b);
+}
+
+/* Back to the top: on long pages, the button appears once you are 75% of the way down */
+(() => {
+  const b = document.querySelector('.to-top');
+  if (!b) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let queued = false;
+  const paint = () => {
+    queued = false;
+    const H = document.documentElement.scrollHeight, room = H - innerHeight;
+    b.classList.toggle('show', H > innerHeight * 2.2 && room > 0 && scrollY / room >= 0.75);
+  };
+  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(paint); } }, { passive: true });
+  addEventListener('resize', paint);
+  paint();
+  b.addEventListener('click', e => {
+    scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    if (e.detail === 0) { const first = document.querySelector('header a'); if (first) first.focus({ preventScroll: true }); }
+  });
+})();

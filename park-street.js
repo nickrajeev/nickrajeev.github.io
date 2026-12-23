@@ -491,3 +491,23 @@ void main() {
   };
   requestAnimationFrame(loop);
 })();
+
+/* Back to the top: on long pages, the button appears once you are 75% of the way down */
+(() => {
+  const b = document.querySelector('.to-top');
+  if (!b) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let queued = false;
+  const paint = () => {
+    queued = false;
+    const H = document.documentElement.scrollHeight, room = H - innerHeight;
+    b.classList.toggle('show', H > innerHeight * 2.2 && room > 0 && scrollY / room >= 0.75);
+  };
+  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(paint); } }, { passive: true });
+  addEventListener('resize', paint);
+  paint();
+  b.addEventListener('click', e => {
+    scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    if (e.detail === 0) { const first = document.querySelector('header a'); if (first) first.focus({ preventScroll: true }); }
+  });
+})();
