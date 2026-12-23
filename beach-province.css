@@ -401,3 +401,6 @@ details.strategy-fold > summary:hover .fold-row span { text-decoration: underlin
 .strategy-fold .fold-row { padding: 24px 28px; border: 0; border-radius: 12px; background: var(--card); transition: background .25s; }
 details.strategy-fold > summary:hover .fold-row { background: #f6f2ea; }
 .strategy-fold[open] > summary { padding-bottom: 0; }
+/* "See all lines explored" in the same light box */
+.lines-fold details.fold > summary { padding: 24px 28px; border: 0; border-radius: 12px; background: var(--card); transition: background .25s; }
+.lines-fold details.fold > summary:hover { background: #f6f2ea; }
