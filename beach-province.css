@@ -397,3 +397,7 @@ details.strategy-fold > summary:hover .fold-row span { text-decoration: underlin
 .fold-body .changed { border-color: var(--rule); background: var(--card); }
 .fold-body .changed .label { color: var(--rust); }
 .fold-body .changed p { color: var(--brown); }
+/* "See the full strategy" as a light box */
+.strategy-fold .fold-row { padding: 24px 28px; border: 0; border-radius: 12px; background: var(--card); transition: background .25s; }
+details.strategy-fold > summary:hover .fold-row { background: #f6f2ea; }
+.strategy-fold[open] > summary { padding-bottom: 0; }
