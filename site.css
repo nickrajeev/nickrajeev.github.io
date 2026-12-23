@@ -75,7 +75,7 @@ button { font: inherit; color: inherit; }
 .index .name { display: block; font-size: clamp(32px, 3.9vw, 56px); line-height: 1.08; font-weight: 600; letter-spacing: -.02em; transition: transform .45s var(--ease); }
 .index .desc { display: block; margin-top: 6px; font-size: 16px; color: var(--text-2); }
 .index .count { flex: none; font-size: 16px; color: var(--text-3); white-space: nowrap; }
-.index .count::after { content: " →"; display: inline-block; transition: transform .45s var(--ease); }
+.index .count::after { content: "→"; display: inline-block; margin-left: .35em; transition: transform .45s var(--ease); }
 .index a:hover .name { transform: translateX(10px); }
 .index a:hover .count::after { transform: translateX(6px); }
 @media (max-width: 520px) { .index .desc { font-size: 14px; } .index .count { font-size: 14px; } }
