@@ -18,6 +18,7 @@
   --sun: #ffcb05;
   --amber: #f2a71e;
   --cancel: #e85b07;
+  --rust: #b5420a;
   --board: #1c2021;
   --rule: rgba(42, 28, 28, .16);
   --sticky: #fff1a1;
@@ -191,7 +192,7 @@ details[open] > p { animation: fade-in .4s ease; }
 .territories { padding-block: clamp(70px, 9vw, 110px); }
 .terr { margin-top: 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .terr li { display: flex; flex-direction: column; background: var(--card); border-radius: 10px; padding: 24px 26px; }
-.terr h3 { font-weight: 800; font-size: 20px; line-height: 1.25; }
+.terr h3 { font-weight: 800; font-size: 20px; line-height: 1.25; color: var(--rust); }
 .terr p { margin-top: 10px; font-size: 15.5px; line-height: 1.6; color: var(--brown); }
 .terr .terr-line { margin-top: auto; padding-top: 18px; font-weight: 700; font-size: 18px; line-height: 1.35; color: var(--ink); }
 @media (max-width: 860px) { .terr { grid-template-columns: 1fr; } }
