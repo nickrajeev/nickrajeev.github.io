@@ -199,3 +199,20 @@ dd { margin-top: 8px; font-size: 18px; line-height: 1.45; color: #fff; }
   .pframe img { transform: translateY(-5%) !important; }
   .route::after, .pin { transition: none; }
 }
+
+/* Labels in sentence case rather than tracked capitals. */
+.label, .tag, .eyebrow, dt { text-transform: none; letter-spacing: .01em; font-size: 14px; }
+
+/* Project details on one plain line. */
+.facts { display: block; padding-block: 26px; font-family: var(--sans); font-size: 16px; line-height: 1.7; }
+.facts div { display: inline; border: 0; padding: 0; }
+.facts div + div::before { content: "·"; margin: 0 .75em; opacity: .55; }
+.facts dt, .facts dd { display: inline; margin: 0; font-size: inherit; line-height: inherit; }
+.facts dt { font-weight: 400; opacity: .75; }
+.facts dt::after { content: ":"; margin-right: .35em; }
+.facts dd { font-weight: 500; }
+@media (max-width: 640px) {
+  .facts div { display: block; }
+  .facts div + div { margin-top: 4px; }
+  .facts div + div::before { content: none; }
+}
