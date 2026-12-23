@@ -345,10 +345,10 @@ details[open] > p { animation: fade-in .4s ease; }
   .tm-link::after { content: ""; position: absolute; left: 50%; bottom: -1px; width: 7px; height: 7px; border-right: 1.4px solid var(--brown); border-bottom: 1.4px solid var(--brown); transform: translateX(-50%) rotate(45deg); }
   .tm-link svg { display: none; }
 }
-.tm-terr .tm-k { display: none; }
+.tm-terr .tm-k, .tm-line .tm-k { display: none; }
 .tm-line p, .tm-terr p { text-wrap: balance; }
 .all-research { border: 0 !important; padding: 0 !important; }
 .all-research > summary { padding: 0; border: 0; }
-@media (max-width: 860px) { .tm-terr .tm-k { display: block; } }
+@media (max-width: 860px) { .tm-terr .tm-k, .tm-line .tm-k { display: block; } }
 .all-research > summary::after { display: inline-block; font-size: 20px; text-decoration: none; }
 @media (max-width: 620px) { .topline ul li.nav-home { display: list-item; } }
