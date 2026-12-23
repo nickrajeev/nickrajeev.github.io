@@ -92,7 +92,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero-art { position: relative; aspect-ratio: 1; display: grid; place-items: center; opacity: 0; animation: fade-in 1s ease .3s forwards; }
 .halo { position: absolute; inset: 4%; border-radius: 50%; background: var(--leaf); transform: scale(.6); animation: grow 1.4s var(--ease-out) .3s forwards; }
 .halo.in2 { inset: 16%; background: #cfe5a8; animation-delay: .45s; }
-.orbit { position: absolute; left: 0; right: 0; bottom: -2%; width: 100%; color: var(--mango); }
 .swinger { position: relative; width: 58%; transform-origin: 50% -10%; filter: drop-shadow(0 30px 36px rgba(31, 61, 29, .3)); translate: 0 var(--py, 0px); }
 .js .swinger { opacity: 0; animation: swing-in 1.8s var(--spring) .55s forwards, sway 6s ease-in-out 2.4s infinite; }
 
