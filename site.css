@@ -1,6 +1,10 @@
 /* Nived Rajeev, portfolio. Dark theme from the wireframe: soft near-black, off-white text. */
 
-@font-face { font-family: "Jost"; src: url(assets/fonts/jost-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Okine"; src: url(assets/fonts/okine-light.woff2) format("woff2"); font-weight: 100 350; font-display: swap; }
+@font-face { font-family: "Okine"; src: url(assets/fonts/okine-regular.woff2) format("woff2"); font-weight: 351 450; font-display: swap; }
+@font-face { font-family: "Okine"; src: url(assets/fonts/okine-medium.woff2) format("woff2"); font-weight: 451 620; font-display: swap; }
+@font-face { font-family: "Okine"; src: url(assets/fonts/okine-bold.woff2) format("woff2"); font-weight: 621 900; font-display: swap; }
+@font-face { font-family: "Gued"; src: url(assets/fonts/gued-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Cormorant Garamond"; src: url(assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
 @font-face { font-family: "Cormorant Garamond"; src: url(assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
 @font-face { font-family: "Cormorant Garamond"; src: url(assets/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
@@ -18,7 +22,7 @@
   --max: 1440px;
   --ease: cubic-bezier(.16, 1, .3, 1);
   --display: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
-  --body: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --body: "Okine", system-ui, -apple-system, "Segoe UI", sans-serif;
   color-scheme: dark;
 }
 
@@ -272,9 +276,10 @@ button { font: inherit; color: inherit; }
 }
 
 
-/* Type: classic serif display (Cormorant Garamond) over a quiet geometric sans (Jost). */
+/* Type: classic serif display (Cormorant Garamond) over a geometric sans (Okine); the home page name is set in Gued. */
 .big, .title, .index .name, .about h2, .card h2, .pieces .t, .a-title, .prose h2, .prose .blog-title { font-family: var(--display); }
 .big { font-size: clamp(60px, 9.6vw, 140px); font-weight: 500; letter-spacing: -.01em; line-height: .95; }
+.big.home-name { font-family: "Gued", var(--display); font-weight: 400; letter-spacing: -.02em; line-height: 1; }
 .title { font-size: clamp(50px, 7.2vw, 104px); font-weight: 500; letter-spacing: -.005em; line-height: .98; }
 .roles, .cv-roles { font-weight: 400; letter-spacing: .01em; }
 .index .name { font-size: clamp(36px, 4.4vw, 64px); font-weight: 500; letter-spacing: 0; line-height: 1.02; }
@@ -287,7 +292,7 @@ button { font: inherit; color: inherit; }
 .prose .blog-title { font-size: clamp(26px, 2.5vw, 34px); font-weight: 600; letter-spacing: 0; }
 .prose h3, .prose h4 { font-weight: 500; }
 .mail { font-weight: 400; letter-spacing: .01em; }
-/* Jost sets a touch smaller than Inter: nudge the small text up. */
+/* Nudge the small text up a touch. */
 .small, .index .desc, .card .role, .pieces .d { font-size: 16px; }
 .card .meta { font-size: 15px; }
 .index .count { font-size: 17px; }
