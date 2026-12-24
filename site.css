@@ -279,7 +279,7 @@ button { font: inherit; color: inherit; }
 /* Type: classic serif display (Cormorant Garamond) over a geometric sans (Okine); the home page name is set in Gued. */
 .big, .title, .index .name, .about h2, .card h2, .pieces .t, .a-title, .prose h2, .prose .blog-title { font-family: var(--display); }
 .big { font-size: clamp(60px, 9.6vw, 140px); font-weight: 500; letter-spacing: -.01em; line-height: .95; }
-.big.home-name { font-family: "Gued", var(--display); font-weight: 400; letter-spacing: -.02em; line-height: 1; }
+.big.home-name { font-family: "Gued", var(--display); font-weight: 400; letter-spacing: normal; font-variant-ligatures: common-ligatures; line-height: 1; } /* letter-spacing must stay normal: browsers drop ligatures (Gued's joined "ed") when it is set */
 .title { font-size: clamp(50px, 7.2vw, 104px); font-weight: 500; letter-spacing: -.005em; line-height: .98; }
 .roles, .cv-roles { font-weight: 400; letter-spacing: .01em; }
 .index .name { font-size: clamp(36px, 4.4vw, 64px); font-weight: 500; letter-spacing: 0; line-height: 1.02; }
