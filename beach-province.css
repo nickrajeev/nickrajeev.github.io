@@ -415,3 +415,7 @@ details.strategy-fold > summary:hover .fold-row { background: #f6f2ea; }
 .to-top .tt-word { font-family: var(--cond); font-size: 13px; line-height: 1; letter-spacing: .12em; text-transform: uppercase; }
 .to-top:hover svg { transform: translateY(-4px); }
 @media (prefers-reduced-motion: reduce) { .to-top { transform: none; } .to-top:hover svg { transform: none; } }
+
+/* Concept disclaimer: an outlined tag above the campaign name */
+.concept-tag { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 22px; padding: 7px 14px 7px 11px; border: 1.5px solid var(--rust); border-radius: 999px; font-family: var(--sans); font-weight: 700; font-size: 14px; line-height: 1.2; color: var(--rust); opacity: 0; animation: fade-up .9s var(--ease-out) .05s forwards; }
+@media (prefers-reduced-motion: reduce) { .concept-tag { animation: fade-in .9s ease .05s forwards; } }
