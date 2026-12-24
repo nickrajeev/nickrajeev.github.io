@@ -210,3 +210,7 @@ dd { margin-top: 8px; font-size: 18px; line-height: 1.45; color: var(--ink); }
 .to-top:hover .tt-flower { transform: rotate(120deg); }
 .to-top:hover .tt-chev { transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) { .to-top { transform: none; } .to-top:hover .tt-flower, .to-top:hover .tt-chev { transform: none; } }
+
+/* Concept disclaimer: an outlined tag above the campaign name */
+.concept-tag { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 22px; padding: 7px 14px 7px 11px; border: 1.5px solid var(--rose); border-radius: 999px; font-family: var(--sans); font-weight: 600; font-size: 14px; line-height: 1.2; color: var(--rose); opacity: 0; animation: fade-up .9s var(--ease-out) .05s forwards; }
+@media (prefers-reduced-motion: reduce) { .concept-tag { animation: fade-in .9s ease .05s forwards; } }
